@@ -1,0 +1,5 @@
+{
+  "name": "Trackr - Student Finance",
+  "description": "A mobile-first expense and finance tracker for students, focusing on borrowing, lending, and splitting bills.",
+  "requestFramePermissions": []
+}
