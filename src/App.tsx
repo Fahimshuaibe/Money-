@@ -158,13 +158,7 @@ export default function App() {
               </h1>
             </div>
             <button 
-              onClick={() => {
-                if(confirm("Are you sure you want to reset all data?")) {
-                  localStorage.clear();
-                  window.location.reload();
-                }
-              }}
-              className="p-2 rounded-full bg-slate-800 text-slate-400 hover:text-red-400 transition-colors"
+              className="p-2 rounded-full bg-slate-800 text-slate-400 hover:text-cyan-400 transition-colors"
             >
               <Settings className="w-5 h-5" />
             </button>
